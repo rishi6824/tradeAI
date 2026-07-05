@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+yfinance
+supabase
+scikit-learn
+pydantic
+python-dotenv
+pandas
